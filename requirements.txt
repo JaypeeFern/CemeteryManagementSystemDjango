@@ -35,7 +35,7 @@ python-ipware==4.1.1
 python-slugify==8.0.4
 requests==2.34.2
 six==1.17.0
-sqlparse==0.6.0
+sqlparse==0.6.1
 sweetify==2.3.1
 tablib==3.10.0
 text-unidecode==1.3
